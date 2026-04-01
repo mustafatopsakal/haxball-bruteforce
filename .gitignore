@@ -1,0 +1,5 @@
+rockyou.txt
+*.log
+__pycache__/
+*.pyc
+.spyproject/
